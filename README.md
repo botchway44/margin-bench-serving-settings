@@ -26,3 +26,12 @@ Fills of 64K and more; Muse at Q4_K_M weights; Muse with the Meta drafter; Muse 
 ## Files
 - `bench.jsonl`: one row per measurement. `scripts/bench.py LABEL [fills]`: run one. `scripts/tune.py LABEL KEY=VAL ... --fills N ...`: change the server settings file, restart the model, measure, and restore (`--restore`). `scripts/qwen-server.env`: the original Qwen settings file.
 - Related: `margin-bench-coding-models` (what the models can do), `margin-memory-bench` (memory retrieval).
+
+## Related repos
+| Repo | Visibility | Holds |
+|---|---|---|
+| `botchway44/margin` | public | the app and the user docs |
+| `botchway44/margin-internal-docs` | private | plans, history, evals, maintainer notes |
+| `botchway44/margin-bench-coding-models` | private | Muse vs Qwen coding comparison: tasks, runs, traces, report |
+| `botchway44/margin-bench-serving-settings` | private | context, KV cache and weights vs speed and recall |
+| `botchway44/margin-memory-bench` | private | memory retrieval benchmark |
