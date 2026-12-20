@@ -16,7 +16,7 @@ How do context size, KV cache type and weights change the speed and recall of a 
 | OS | macOS 27.3 |
 | Software | `llama-server` build 12774 (llama.cpp), Python 3.12 |
 
-Other work shared this machine during some runs, and the power source (battery or mains) was not recorded, so absolute speeds may be a little low. Compare models and settings against each other, not against other hardware.
+Runs were on mains power. Other work shared this machine during some runs, so absolute speeds may be a little low. Compare models and settings against each other, not against other hardware.
 
 ## Method
 
