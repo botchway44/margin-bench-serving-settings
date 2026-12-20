@@ -4,9 +4,23 @@ How do context size, KV cache type and weights change the speed and recall of a 
 
 **Status: in progress.** Only Muse Glimmer 30B Q8_0 at 4K and 16K fill is measured so far.
 
+## Machine
+
+| | |
+|---|---|
+| Computer | MacBook Pro (Mac17,8), Apple M5 Pro |
+| CPU | 18 cores (6 super + 12 performance) |
+| GPU | 20 cores, Metal 4 |
+| Memory | 48 GB unified |
+| Disk | 1 TB SSD (926 GB usable) |
+| OS | macOS 27.3 |
+| Software | `llama-server` build 12774 (llama.cpp), Python 3.12 |
+
+Other work shared this machine during some runs, and the power source (battery or mains) was not recorded, so absolute speeds may be a little low. Compare models and settings against each other, not against other hardware.
+
 ## Method
 
-Apple M5 Pro, 48 GB. One slot, flash attention on, 99 GPU layers, `UBATCH=2048`. Each row: a prompt of about N filler tokens with a one-line fact (the needle) hidden at 50% depth, then a question about it. `cache_prompt` off, answer cap 3000 tokens. Speeds come from the server's own timings.
+One slot, flash attention on, 99 GPU layers, `UBATCH=2048`. Each row: a prompt of about N filler tokens with a one-line fact (the needle) hidden at 50% depth, then a question about it. `cache_prompt` off, answer cap 3000 tokens. Speeds come from the server's own timings.
 
 ## Results (Muse Glimmer 30B Q8_0, context 131072)
 
